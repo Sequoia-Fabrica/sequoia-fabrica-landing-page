@@ -5,6 +5,7 @@ import { urlConstants } from "../text/urlConstants";
 import Link from "next/link";
 import ImageCarousel from "../components/Carousel/ImageCarousel";
 import Head from "next/head"
+import SocialMeta from "../components/SocialMeta/SocialMeta"
 
 
 
@@ -21,6 +22,7 @@ export default function Home() {
         <title key="metatitle">{metadata.title}</title>
         <meta key="metadesc" name="description" content={metadata.description} />
       </Head>
+      <SocialMeta title={metadata.title} description={metadata.description} path="/" />
       <ImageCarousel images={["/images/banner_1.jpg", "/images/banner_2.jpg", "/images/banner_3.jpg", "/images/banner_4.jpg", "/images/banner_5.jpg", "/images/banner_6.png", "/images/banner_7.jpg"]} />
       <div className="About m-4 max-w-screen-md mx-auto grid grid-cols-2 gap-4 p-8">
         <div className="col-span-2">

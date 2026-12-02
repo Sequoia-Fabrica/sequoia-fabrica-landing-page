@@ -1,0 +1,7 @@
+# Sequoia Fabrica welcomes search engines and AI assistants.
+# A plain-text guide to this site for LLMs: https://sequoiafabrica.org/llms.txt
+
+User-agent: *
+Allow: /
+
+Sitemap: https://sequoiafabrica.org/sitemap.xml
