@@ -1,0 +1,47 @@
+# Sequoia Fabrica
+
+> Sequoia Fabrica is a volunteer-run, 501(c)(3) non-profit community makerspace and workshop in San Francisco's Potrero Hill neighborhood. It offers affordable public classes in sewing and fiber arts, woodworking, electronics, digital fabrication, printmaking and crafts, plus 24/7 memberships for makers who want to use the tools and space.
+
+- Address: 1736 18th Street, San Francisco, CA 94107 (Potrero Hill; near Muni bus lines 19, 22 and 55)
+- Email: info@sequoiafabrica.org
+- Phone (text or voicemail): (415) 935-0478
+- Classes and events: https://bookwhen.com/sequoiafabrica (open to the public, RSVP required; about $20 on average; scholarships available)
+- Membership: $100, $150 or $200 per month (discounted, standard, sponsor); 18+; visit, apply, attend an orientation, then pay dues
+- Visiting: no drop-in hours or one-off tours; the way to see the space is to attend an event
+- Non-profit: California Public Benefit Corporation, 501(c)(3), EIN 93-4496044; donations are tax-deductible
+- Founded November 2023; opened March 2024; run entirely by volunteers
+
+Each page below links to a plain markdown version. The complete site content is in one file at https://sequoiafabrica.org/llms-full.txt.
+
+## About
+
+- [About Us](https://sequoiafabrica.org/docs/about.md): Sequoia Fabrica is a volunteer-run, 501(c)(3) non-profit, intergenerational community workshop and makerspace in San Francisco's Potrero Hill, open since 2024.
+- [Frequently Asked Questions](https://sequoiafabrica.org/docs/faq.md): Frequently asked questions about Sequoia Fabrica Makerspace.
+- [Tools and Equipment at our Makerspace](https://sequoiafabrica.org/docs/tools.md): Sewing, knitting, 3d printers, laser cutter, and woodworking equipment at our San Francisco makerspace.
+- [Contact](https://sequoiafabrica.org/docs/contact.md): Get in touch with Sequoia Fabrica Makerspace.
+
+## Get involved
+
+- [Membership](https://sequoiafabrica.org/docs/membership.md): Join Sequoia Fabrica as a member.
+- [Teach A Class](https://sequoiafabrica.org/docs/teach.md): Teach a class and share your passion and skills with others
+- [Partner](https://sequoiafabrica.org/docs/partner.md): Partner with Sequoia Fabrica for team building and community events.
+- [Donate](https://sequoiafabrica.org/docs/donate.md): Donate to support Sequoia Fabrica Makerspace.
+
+## Policies
+
+- [Code Of Conduct](https://sequoiafabrica.org/docs/code_of_conduct.md): Sequoia Fabrica's Code Of Conduct.
+
+## Events
+
+- [Upcoming events](https://sequoiafabrica.org/events.md): public classes and events for the next 60 days, updated daily (15 listed now)
+- [Bookwhen schedule and registration](https://bookwhen.com/sequoiafabrica): the live source of truth for dates and tickets
+- [iCalendar feed](https://sequoiafabrica.org/calendars/bookwhen.ics): the public event calendar in .ics format
+
+## Optional
+
+- [Wiki](https://wiki.sequoiafabrica.org/wiki): detailed equipment notes, policies, volunteer information and past events
+- [Impact summary](https://wiki.sequoiafabrica.org/wiki/Impact): attendance and program numbers
+- [Donate](https://opencollective.com/sequoia-fabrica): Open Collective
+- [Newsletter](https://dashboard.mailerlite.com/forms/1197290/139047052633965606/share)
+- [Instagram](https://www.instagram.com/sequoia.fabrica)
+- [Mastodon](https://sfba.social/@sequoiafabrica)
