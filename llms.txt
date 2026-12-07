@@ -33,7 +33,7 @@ Each page below links to a plain markdown version. The complete site content is 
 
 ## Events
 
-- [Upcoming events](https://sequoiafabrica.org/events.md): public classes and events for the next 60 days, updated daily (16 listed now)
+- [Upcoming events](https://sequoiafabrica.org/events.md): public classes and events for the next 60 days, updated daily (15 listed now)
 - [Bookwhen schedule and registration](https://bookwhen.com/sequoiafabrica): the live source of truth for dates and tickets
 - [iCalendar feed](https://sequoiafabrica.org/calendars/bookwhen.ics): the public event calendar in .ics format
 

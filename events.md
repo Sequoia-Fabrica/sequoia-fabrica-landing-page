@@ -1,13 +1,6 @@
 # Upcoming Events at Sequoia Fabrica
 
-Public classes and events for the next 60 days, as of Sun, Dec 6, 2026. All events are at 1736 18th Street, San Francisco, CA 94107. RSVP is required unless stated. The live schedule and registration are at https://bookwhen.com/sequoiafabrica.
-
-## Ornament Making Party: Scooter Edition
-
-- When: Sun, Dec 6, 2026, 4:00 PM–7:00 PM Pacific
-- Register: https://bookwhen.com/sequoiafabrica/e/ev-swiz9-20261206160000
-
-Scooter ornament decorating and cookie exchange
+Public classes and events for the next 60 days, as of Mon, Dec 7, 2026. All events are at 1736 18th Street, San Francisco, CA 94107. RSVP is required unless stated. The live schedule and registration are at https://bookwhen.com/sequoiafabrica.
 
 ## Hack Night
 
