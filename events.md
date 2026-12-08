@@ -1,13 +1,6 @@
 # Upcoming Events at Sequoia Fabrica
 
-Public classes and events for the next 60 days, as of Mon, Dec 7, 2026. All events are at 1736 18th Street, San Francisco, CA 94107. RSVP is required unless stated. The live schedule and registration are at https://bookwhen.com/sequoiafabrica.
-
-## Hack Night
-
-- When: Mon, Dec 7, 2026, 7:00 PM–10:00 PM Pacific
-- Register: https://bookwhen.com/sequoiafabrica/e/ev-sbnmt-20261207190000
-
-Join us to dig into your electronics project with others. We have tools and supplies which may help you complete your build.
+Public classes and events for the next 60 days, as of Tue, Dec 8, 2026. All events are at 1736 18th Street, San Francisco, CA 94107. RSVP is required unless stated. The live schedule and registration are at https://bookwhen.com/sequoiafabrica.
 
 ## Sewing 101
 
@@ -50,6 +43,13 @@ Already submitted a membership application (https://forms.gle/r3AytzzxeKX7NUaM8)
 You can read more about the membership process here (https://sequoiafabrica.org/docs/membership) and complete a membership application (available here (https://forms.gle/r3AytzzxeKX7NUaM8)). 
 If you are want to know more about our facilities, but you aren't ready to apply to be a member, look for a class or event that interests you. We also host regular open houses!
 
+## Cozy Ornaments and Holiday Lights
+
+- When: Thu, Dec 17, 2026, 2:00 PM–7:00 PM Pacific
+- Register: https://bookwhen.com/sequoiafabrica/e/ev-s0h42-20261217140000
+
+Decorate and make your own ornaments with us for a cozy time! Choose between coloring in wooden ornaments and making small wooden reindeer, while you enjoy our holiday lights.
+
 ## Upmending (upcycling + mending) Social
 
 - When: Mon, Dec 21, 2026, 7:00 PM–9:00 PM Pacific
@@ -71,7 +71,7 @@ If you are want to know more about our facilities, but you aren't ready to apply
 
 ## Acrylic Painting Social
 
-- When: Mon, Jan 11, 2027, 6:00 PM–8:00 PM Pacific
+- When: Mon, Jan 11, 2027, 6:00 PM–9:00 PM Pacific
 - Register: https://bookwhen.com/sequoiafabrica/e/ev-sh0rp-20270111180000
 
 Please join us for a night of painting, socializing, and chilling. Provided canvas size is 8"x10".
