@@ -1,13 +1,6 @@
 # Upcoming Events at Sequoia Fabrica
 
-Public classes and events for the next 60 days, as of Tue, Dec 8, 2026. All events are at 1736 18th Street, San Francisco, CA 94107. RSVP is required unless stated. The live schedule and registration are at https://bookwhen.com/sequoiafabrica.
-
-## Sewing 101
-
-- When: Tue, Dec 8, 2026, 7:00 PM–8:30 PM Pacific
-- Register: https://bookwhen.com/sequoiafabrica/e/ev-s2p6e-20261208190000
-
-Learn how to thread and operate a domestic sewing machine! No previous sewing experience required. Course is 1.5 hours long. Payton, a member of the sewing community at Sequoia Fabrica, will be teaching the class.
+Public classes and events for the next 60 days, as of Wed, Dec 9, 2026. All events are at 1736 18th Street, San Francisco, CA 94107. RSVP is required unless stated. The live schedule and registration are at https://bookwhen.com/sequoiafabrica.
 
 ## Zine/Art Book Social
 

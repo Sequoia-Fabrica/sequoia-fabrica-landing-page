@@ -495,9 +495,8 @@ Source: https://sequoiafabrica.org/events.md
 
 # Upcoming Events at Sequoia Fabrica
 
-Public classes and events for the next 60 days, as of Tue, Dec 8, 2026. All events are at 1736 18th Street, San Francisco, CA 94107. RSVP is required unless stated. The live schedule and registration are at https://bookwhen.com/sequoiafabrica.
+Public classes and events for the next 60 days, as of Wed, Dec 9, 2026. All events are at 1736 18th Street, San Francisco, CA 94107. RSVP is required unless stated. The live schedule and registration are at https://bookwhen.com/sequoiafabrica.
 
-- Tue, Dec 8, 2026, 7:00 PM–8:30 PM Pacific: [Sewing 101](https://bookwhen.com/sequoiafabrica/e/ev-s2p6e-20261208190000)
 - Fri, Dec 11, 2026, 7:00 PM–9:00 PM Pacific: [Zine/Art Book Social](https://bookwhen.com/sequoiafabrica/e/ev-sg2v6-20261211190000)
 - Mon, Dec 14, 2026, 6:30 PM–8:30 PM Pacific: [Programming LEDs](https://bookwhen.com/sequoiafabrica/e/ev-sddex-20261214183000)
 - Mon, Dec 14, 2026, 7:00 PM–10:00 PM Pacific: [Hack Night](https://bookwhen.com/sequoiafabrica/e/ev-sxtwh-20261214190000)
