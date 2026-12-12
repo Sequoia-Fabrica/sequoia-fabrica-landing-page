@@ -495,9 +495,8 @@ Source: https://sequoiafabrica.org/events.md
 
 # Upcoming Events at Sequoia Fabrica
 
-Public classes and events for the next 60 days, as of Fri, Dec 11, 2026. All events are at 1736 18th Street, San Francisco, CA 94107. RSVP is required unless stated. The live schedule and registration are at https://bookwhen.com/sequoiafabrica.
+Public classes and events for the next 60 days, as of Sat, Dec 12, 2026. All events are at 1736 18th Street, San Francisco, CA 94107. RSVP is required unless stated. The live schedule and registration are at https://bookwhen.com/sequoiafabrica.
 
-- Fri, Dec 11, 2026, 7:00 PM–9:00 PM Pacific: [Zine/Art Book Social](https://bookwhen.com/sequoiafabrica/e/ev-sg2v6-20261211190000)
 - Mon, Dec 14, 2026, 6:30 PM–8:30 PM Pacific: [Programming LEDs](https://bookwhen.com/sequoiafabrica/e/ev-sddex-20261214183000)
 - Mon, Dec 14, 2026, 7:00 PM–10:00 PM Pacific: [Hack Night](https://bookwhen.com/sequoiafabrica/e/ev-sxtwh-20261214190000)
 - Tue, Dec 15, 2026, 7:00 PM–8:00 PM Pacific: [Member Applicant Orientation](https://bookwhen.com/sequoiafabrica/e/ev-srtru-20261215190000)
@@ -511,3 +510,4 @@ Public classes and events for the next 60 days, as of Fri, Dec 11, 2026. All eve
 - Mon, Jan 18, 2027, 7:00 PM–9:00 PM Pacific: [Upmending (upcycling + mending) Social](https://bookwhen.com/sequoiafabrica/e/ev-slb3o-20270118190000)
 - Tue, Jan 19, 2027, 7:00 PM–8:00 PM Pacific: [Member Applicant Orientation](https://bookwhen.com/sequoiafabrica/e/ev-srtru-20270119190000)
 - Tue, Feb 2, 2027, 7:00 PM–8:00 PM Pacific: [Member Applicant Orientation](https://bookwhen.com/sequoiafabrica/e/ev-se5d4-20270202190000)
+- Tue, Feb 9, 2027, 7:00 PM–8:30 PM Pacific: [Sewing 101](https://bookwhen.com/sequoiafabrica/e/ev-szrsc-20270209190000)

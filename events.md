@@ -1,16 +1,6 @@
 # Upcoming Events at Sequoia Fabrica
 
-Public classes and events for the next 60 days, as of Fri, Dec 11, 2026. All events are at 1736 18th Street, San Francisco, CA 94107. RSVP is required unless stated. The live schedule and registration are at https://bookwhen.com/sequoiafabrica.
-
-## Zine/Art Book Social
-
-- When: Fri, Dec 11, 2026, 7:00 PM–9:00 PM Pacific
-- Register: https://bookwhen.com/sequoiafabrica/e/ev-sg2v6-20261211190000
-
-Bring a zine or art book, swap with each other, or just come meet people making prints in SF. All levels welcome.
-Part 1: Intros, plus share a favorite zine or art book.
-Part 2: Make mini zines together. Drawing supplies are provided, and you’re welcome to bring your own prints or images. If time allows, I can help you turn your work into a riso zine.
-Part 3: Share the zines we made, or just hang out over tea and chat.
+Public classes and events for the next 60 days, as of Sat, Dec 12, 2026. All events are at 1736 18th Street, San Francisco, CA 94107. RSVP is required unless stated. The live schedule and registration are at https://bookwhen.com/sequoiafabrica.
 
 ## Programming LEDs
 
@@ -118,3 +108,10 @@ If you are want to know more about our facilities, but you aren't ready to apply
 Already submitted a membership application (https://forms.gle/r3AytzzxeKX7NUaM8)? This session takes roughly 45 minutes, and we will go over our mission as an organization, what we expect from members, as well as the facilities. This is not a general tour or training session for any equipment.
 You can read more about the membership process here (https://sequoiafabrica.org/docs/membership) and complete a membership application (available here (https://forms.gle/r3AytzzxeKX7NUaM8)). 
 If you are want to know more about our facilities, but you aren't ready to apply to be a member, look for a class or event that interests you. We also host regular open houses!
+
+## Sewing 101
+
+- When: Tue, Feb 9, 2027, 7:00 PM–8:30 PM Pacific
+- Register: https://bookwhen.com/sequoiafabrica/e/ev-szrsc-20270209190000
+
+Learn how to thread and operate a domestic sewing machine! No previous sewing experience required. Course is 1.5 hours long. Payton, a member of the sewing community at Sequoia Fabrica, will be teaching the class.
