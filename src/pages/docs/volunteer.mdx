@@ -1,0 +1,55 @@
+import DocumentLayout from '@/src/components/docs/DocumentLayout'
+import { urlConstants } from '@/src/text/urlConstants';
+export const metadata = {
+  title: "Volunteer",
+  description: "Volunteer at Sequoia Fabrica, a 100% volunteer-run community makerspace in San Francisco."
+};
+
+# Volunteer at Sequoia Fabrica
+
+**Sequoia Fabrica is 100% volunteer-run.** Every class, open house, tool repair and tidy shelf happens because someone in our community chose to help. Volunteering is how we keep a makerspace affordable in San Francisco, and it's one of the best ways to learn new skills and meet other makers.
+
+You don't need to be an expert. If you're curious, reliable, and happy to pitch in, there's a place for you.
+
+## Ways to help
+
+* **Teach a class.** Share a skill or a craft with the community. First-time teachers are welcome, and we'll help you plan it. [Learn about teaching](/docs/teach).
+* **Host or help at events.** Socials, open houses and workshops always need people to set up, greet guests and clean up.
+* **Keep the space running.** Cleaning, organizing, restocking, and maintaining tools and machines.
+* **Look after a grove.** Our groves are interest groups (woodworking, textiles, fabrication, electronics and more), and each needs people to care for its area and help train others. [What is a grove?](./faq#what_is_a_grove)
+* **Help behind the scenes.** Onboarding new members, newsletters and social media, events scheduling, and serving on the board.
+
+## Member-Volunteer Program
+
+The Member-Volunteer Program is an alternative route to membership. Instead of paying monthly dues, member-volunteers contribute a set number of volunteer hours each month, and get the same access to the space as dues-paying members.
+
+How it works:
+
+1. **Visit us:** Come to one of our [events](./events) to get a feel for the space and meet the community.
+2. **Sign the waiver:** <a href={urlConstants.docusealWaiver}>Sign the waiver</a>. Waivers are required for everyone who uses the space.
+3. **Apply:** Read about the [Member-Volunteer Program](https://wiki.sequoiafabrica.org/wiki/Member-Volunteer_Program) on our wiki and submit an application. You'll be asked which volunteer track fits your interests.
+4. **Attend an orientation:** Sign up for a <a href={urlConstants.bookWhen} data-goatcounter-click={urlConstants.bookWhen}>member applicant orientation</a>, held on the 1st and 3rd Tuesdays of each month at 7PM.
+5. **Final review:** We'll schedule a short final review to go over how the space works and get you access to the facility.
+6. **Volunteer and check in:** Pick up tasks, teach, or help at events. On the first Monday of each month, you'll get a quick check-in form to tell us how it went and whether you need help finding work.
+
+You must be **18 years of age or older** to join the Member-Volunteer Program.
+
+## What you get out of it
+
+* Hands-on experience with tools, machines and techniques across many crafts
+* A community of makers to learn from and build with
+* Discounts on classes and invitations to member and volunteer events
+* A voice in shaping Sequoia Fabrica through our community meetings
+* Professional references or community service verification, if needed
+
+## Get started
+
+Ready to help? Start with the [Member-Volunteer Program](https://wiki.sequoiafabrica.org/wiki/Member-Volunteer_Program), or [teach a class](/docs/teach).
+
+Want to help out once without joining? [Get in touch](./contact) and tell us what you'd like to do.
+
+Questions? Check our [FAQ](./faq), read more about [volunteering on our wiki](https://wiki.sequoiafabrica.org/wiki/Volunteers), or [reach out to us](./contact).
+
+export default function MDXPage({ children }) {
+  return <DocumentLayout metadata={metadata}>{children}</DocumentLayout>;
+}
