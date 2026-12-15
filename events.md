@@ -1,21 +1,6 @@
 # Upcoming Events at Sequoia Fabrica
 
-Public classes and events for the next 60 days, as of Mon, Dec 14, 2026. All events are at 1736 18th Street, San Francisco, CA 94107. RSVP is required unless stated. The live schedule and registration are at https://bookwhen.com/sequoiafabrica.
-
-## Programming LEDs
-
-- When: Mon, Dec 14, 2026, 6:30 PM–8:30 PM Pacific
-- Register: https://bookwhen.com/sequoiafabrica/e/ev-sddex-20261214183000
-
-You'll flash code onto an ESP32-C3 microcontroller, get color moving down the strip, then change the program and flash it again — faster, brighter, different colors, a different pattern. Along the way we'll cover what a microcontroller actually is, how ten LEDs share a single data wire, and why your code has to be written a particular way to keep the lights responsive.
-This class is for absolute beginners. No electronics experience, no coding experience, and no soldering required — everything is wired up in advance and plugs into a breadboard.
-
-## Hack Night
-
-- When: Mon, Dec 14, 2026, 7:00 PM–10:00 PM Pacific
-- Register: https://bookwhen.com/sequoiafabrica/e/ev-sxtwh-20261214190000
-
-Join us to dig into your electronics project with others. We have tools and supplies which may help you complete your build.
+Public classes and events for the next 60 days, as of Tue, Dec 15, 2026. All events are at 1736 18th Street, San Francisco, CA 94107. RSVP is required unless stated. The live schedule and registration are at https://bookwhen.com/sequoiafabrica.
 
 ## Member Applicant Orientation
 
