@@ -1,6 +1,6 @@
 # Upcoming Events at Sequoia Fabrica
 
-Public classes and events for the next 60 days, as of Wed, Dec 16, 2026. All events are at 1736 18th Street, San Francisco, CA 94107. RSVP is required unless stated. The live schedule and registration are at https://bookwhen.com/sequoiafabrica.
+Public classes and events for the next 60 days, as of Thu, Dec 17, 2026. All events are at 1736 18th Street, San Francisco, CA 94107. RSVP is required unless stated. The live schedule and registration are at https://bookwhen.com/sequoiafabrica.
 
 ## Cozy Ornaments and Holiday Lights
 
