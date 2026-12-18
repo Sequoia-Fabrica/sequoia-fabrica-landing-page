@@ -1,13 +1,6 @@
 # Upcoming Events at Sequoia Fabrica
 
-Public classes and events for the next 60 days, as of Thu, Dec 17, 2026. All events are at 1736 18th Street, San Francisco, CA 94107. RSVP is required unless stated. The live schedule and registration are at https://bookwhen.com/sequoiafabrica.
-
-## Cozy Ornaments and Holiday Lights
-
-- When: Thu, Dec 17, 2026, 2:00 PM–7:00 PM Pacific
-- Register: https://bookwhen.com/sequoiafabrica/e/ev-s0h42-20261217140000
-
-Decorate and make your own ornaments with us for a cozy time! Choose between coloring in wooden ornaments and making small wooden reindeer, while you enjoy our holiday lights.
+Public classes and events for the next 60 days, as of Fri, Dec 18, 2026. All events are at 1736 18th Street, San Francisco, CA 94107. RSVP is required unless stated. The live schedule and registration are at https://bookwhen.com/sequoiafabrica.
 
 ## Upmending (upcycling + mending) Social
 
