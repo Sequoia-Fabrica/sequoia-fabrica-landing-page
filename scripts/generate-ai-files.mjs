@@ -27,6 +27,7 @@ const PAGES = [
   { slug: 'faq', section: 'About' },
   { slug: 'tools', section: 'About' },
   { slug: 'membership', section: 'Get involved' },
+  { slug: 'volunteer', section: 'Get involved' },
   { slug: 'teach', section: 'Get involved' },
   { slug: 'partner', section: 'Get involved' },
   { slug: 'donate', section: 'Get involved' },
