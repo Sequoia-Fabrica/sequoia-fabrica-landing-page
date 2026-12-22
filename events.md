@@ -1,16 +1,6 @@
 # Upcoming Events at Sequoia Fabrica
 
-Public classes and events for the next 60 days, as of Mon, Dec 21, 2026. All events are at 1736 18th Street, San Francisco, CA 94107. RSVP is required unless stated. The live schedule and registration are at https://bookwhen.com/sequoiafabrica.
-
-## Upmending (upcycling + mending) Social
-
-- When: Mon, Dec 21, 2026, 7:00 PM–9:00 PM Pacific
-- Register: https://bookwhen.com/sequoiafabrica/e/ev-slb3o-20261221190000
-
-Have a piece of clothing that isn't getting as much of your attention or love anymore? Have something with imperfections you want to hide? Holes, rips, snags, or tears in your clothing? This is the workshop for you!
-We have a bunch of fabric samples that would be great for upcycling, patches and other mending endeavors. We'll have community members there to help you with your projects and instruct or guide you on the best way to complete your goal.
-Note: We will not be completing your projects for you, we want you to learn how to! This workshop is for people who want to be the one mending and sewing (we will help you if it's needed, of course).
-Bring your unloved item and let's transform it into something you're obsessed with! Fabric and supplies will be provided but feel free to bring your own if you have a project in mind!
+Public classes and events for the next 60 days, as of Tue, Dec 22, 2026. All events are at 1736 18th Street, San Francisco, CA 94107. RSVP is required unless stated. The live schedule and registration are at https://bookwhen.com/sequoiafabrica.
 
 ## Member Applicant Orientation
 
