@@ -23,6 +23,7 @@ export default function NavigationBar() {
                     <NavigationBarItem name='Events' data-goatcounter-click={urlConstants.bookWhen} url={urlConstants.bookWhen} />
                     <NavigationBarItem name='Donate' url='/docs/donate' />
                     <NavigationBarItem name='Membership' url='/docs/membership' />
+                    <NavigationBarItem name='Volunteer' url='/docs/volunteer' />
                     <NavigationBarItem name='FAQ' url='/docs/faq' />
                     <NavigationBarItem name='Partner' url='/docs/partner' />
                     <NavigationBarItem name='About' url='/docs/about' />
