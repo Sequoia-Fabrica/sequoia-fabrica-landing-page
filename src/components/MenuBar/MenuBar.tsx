@@ -17,6 +17,7 @@ const MenuBar: React.FC<MenuBarProps> = ({ isMenuOpen = false, selectHandler}) =
           <MenuBarItem name='Events' url={urlConstants.bookWhen} data-goatcounter-click={urlConstants.bookWhen} handler={selectHandler}/>
           <MenuBarItem name='Donate' url='/docs/donate' handler={selectHandler}/>
           <MenuBarItem name='Membership' url='/docs/membership' handler={selectHandler}/>
+          <MenuBarItem name='Volunteer' url='/docs/volunteer' handler={selectHandler}/>
           <MenuBarItem name='FAQ' url='/docs/faq' handler={selectHandler}/>
           <MenuBarItem name='Partner' url='/docs/partner' handler={selectHandler}/>
           <MenuBarItem name='About' url='/docs/about' handler={selectHandler}/>
